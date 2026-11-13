@@ -14,5 +14,6 @@
   environment.systemPackages = with pkgs; [
     ffmpegthumbnailer
     dux-calendar
+    hyprshutdown
   ];
 }
