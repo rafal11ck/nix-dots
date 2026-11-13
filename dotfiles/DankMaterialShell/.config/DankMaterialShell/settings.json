@@ -660,5 +660,7 @@
   "floatingWindowSyncGlobal": true,
   "floatingWindowTitleBars": true,
   "osdAlwaysShowValue": false,
-  "calendarBackend": "dankcal"
+  "calendarBackend": "dankcal",
+  "mouseNaturalScroll": false,
+  "touchpadNaturalScroll": false
 }

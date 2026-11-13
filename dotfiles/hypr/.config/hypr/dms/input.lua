@@ -3,7 +3,7 @@
 hl.config({
 	input = {
 		touchpad = {
-			natural_scroll = true,
+			natural_scroll = false,
 			tap_to_click = true,
 		},
 	},
