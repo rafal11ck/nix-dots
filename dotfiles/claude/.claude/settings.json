@@ -26,7 +26,8 @@
     "caveman@caveman": false,
     "code-simplifier@claude-plugins-official": true,
     "gitops-skills@fluxcd": true,
-    "gopls-lsp@claude-plugins-official": true
+    "gopls-lsp@claude-plugins-official": true,
+    "superpowers@superpowers-marketplace": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -39,6 +40,12 @@
       "source": {
         "source": "github",
         "repo": "fluxcd/agent-skills"
+      }
+    },
+    "superpowers-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers-marketplace"
       }
     }
   },

@@ -659,5 +659,6 @@
   "radiusMode": "scale",
   "floatingWindowSyncGlobal": true,
   "floatingWindowTitleBars": true,
-  "osdAlwaysShowValue": false
+  "osdAlwaysShowValue": false,
+  "calendarBackend": "dankcal"
 }
