@@ -27,7 +27,8 @@
     "code-simplifier@claude-plugins-official": true,
     "gitops-skills@fluxcd": true,
     "gopls-lsp@claude-plugins-official": true,
-    "superpowers@superpowers-marketplace": true
+    "superpowers@claude-plugins-official": true,
+    "diagram-design@diagram-design": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -42,10 +43,10 @@
         "repo": "fluxcd/agent-skills"
       }
     },
-    "superpowers-marketplace": {
+    "diagram-design": {
       "source": {
         "source": "github",
-        "repo": "obra/superpowers-marketplace"
+        "repo": "cathrynlavery/diagram-design"
       }
     }
   },
@@ -55,6 +56,12 @@
     },
     "claude-opus-5-5": {
       "effortLevel": "high"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high"
+    },
+    "claude-fable-5-1": {
+      "effortLevel": "xhigh"
     }
   },
   "skipDangerousModePermissionPrompt": true,
