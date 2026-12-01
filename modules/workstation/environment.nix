@@ -57,7 +57,6 @@
     jellyfin-mpv-shim
     jetbrains.goland
     jetbrains.idea
-    jetbrains.rider
     jq
     kdePackages.okular
     krew
@@ -81,7 +80,7 @@
     nixfmt
     nmap
     nsxiv
-    nvtopPackages.full
+    nvtop
     opencode
     openssh-askpass
     openssl
