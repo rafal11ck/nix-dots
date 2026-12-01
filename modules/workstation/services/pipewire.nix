@@ -11,9 +11,6 @@
     pulse = {
       enable = true;
     };
-    jack = {
-      enable = true;
-    };
     wireplumber = {
       enable = true;
       extraConfig."51-clock-drift" = {
