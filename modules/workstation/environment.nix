@@ -27,7 +27,9 @@
     asciinema-agg
     borgbackup
     brightnessctl
+    bubblewrap
     claude-code
+    codex
     ddcutil
     dict
     dig
@@ -117,6 +119,7 @@
     })
     swappy
     syncplay
+    t3code
     talosctl
     termdown
     tesseract
