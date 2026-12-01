@@ -61,6 +61,11 @@
     nh = {
       enable = true;
       flake = "/home/${config.values.mainUser}/nix-dots";
+      clean = {
+        enable = true;
+        dates = "weekly";
+        extraArgs = "--keep-since 30d --keep 2";
+      };
     };
     kdeconnect.enable = true;
     gpu-screen-recorder.enable = true;
