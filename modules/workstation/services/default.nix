@@ -17,6 +17,18 @@
       listenPort = 9123;
     };
 
+    sunshine = {
+      enable = true;
+      autoStart = false;
+      openFirewall = true;
+      settings = {
+        capture = "wlr";
+        output_name = "TABLET";
+        origin_web_ui_allowed = "pc";
+        stream_audio = "disabled";
+      };
+    };
+
     udisks2.enable = true;
     dictd.enable = true;
     davfs2.enable = true;

@@ -484,7 +484,15 @@ hl.window_rule({
 
 require("appsworkspaces")
 require("dms.colors")
+local monitor = hl.monitor
+hl.monitor = function(rule)
+  if rule.output == "TABLET" then
+    rule.mode = "2800x1752@60"
+  end
+  return monitor(rule)
+end
 require("dms.outputs")
+hl.monitor = monitor
 require("dms.layout")
 require("dms.cursor")
 require("dms.windowrules")
