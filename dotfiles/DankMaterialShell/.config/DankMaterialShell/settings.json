@@ -52,7 +52,7 @@
     {
       "id": "brightnessSlider",
       "enabled": true,
-      "deviceName": "ddc:i2c-3",
+      "deviceName": "",
       "w": 4,
       "h": 1
     },
