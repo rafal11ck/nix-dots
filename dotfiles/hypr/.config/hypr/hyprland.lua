@@ -97,7 +97,8 @@ hl.animation({
 
 local onCreatedEmpty = {
   ["special:terminal"] = cmdmainterminal,
-  ["special:sysmon"] = "foot btop",
+  ["special:sysmon"] = "dms ipc call processlist open",
+  ["special:calendar"] = "dcal show",
 }
 
 hl.on("workspace.created", function(ws)
@@ -198,6 +199,8 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 hl.bind(mainMod .. " + return", hl.dsp.workspace.toggle_special("terminal"), { repeating = true })
 hl.bind(mainMod .. " + SHIFT + return", hl.dsp.window.move({ workspace = "special:terminal" }), { repeating = true })
+
+hl.bind(mainMod .. " + SHIFT + C", hl.dsp.workspace.toggle_special("calendar"), { description = "calendar" })
 
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("app2unit -- firefox"), { repeating = true })
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("nautilus"), { repeating = true })
@@ -496,6 +499,24 @@ hl.monitor = monitor
 require("dms.layout")
 require("dms.cursor")
 require("dms.windowrules")
+
+hl.window_rule({
+  match = {
+    class = "^(dev\\.duxlabs\\.shell)$",
+    title = "^(System Monitor)$",
+  },
+  workspace = "special:sysmon",
+  float = false,
+})
+
+hl.window_rule({
+  match = {
+    class = "^(dev\\.duxlabs\\.calendar)$",
+    title = "^(Calendar)$",
+  },
+  workspace = "special:calendar",
+})
+
 hl.config({
   input = {
     kb_layout = "pl",
