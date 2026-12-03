@@ -45,6 +45,7 @@
     gnuplot
     gh
     gitleaks
+    glab
     go-task
     grim
     hicolor-icon-theme
