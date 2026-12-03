@@ -1,0 +1,7 @@
+# NixOS services
+
+- When adding or changing a rarely used service, prefer systemd socket activation if the service and its NixOS module support it. Use the module's existing socket configuration when available. Starting the service on the first connection is an acceptable trade-off.
+- For services that can safely stop while idle, use a supported idle timeout or per-connection instances where appropriate. Socket activation alone starts the service on demand and does not stop it afterward. Keep the listening socket active so the next connection can start the service again.
+- For a rarely used stream service with a substantial idle resource footprint and no native socket activation, evaluate `systemd-socket-proxyd`. Start the backend as a dependency of the proxy, configure the proxy with `--exit-idle-time=`, and set `StopWhenUnneeded=true` on the backend. Keep the socket in `sockets.target` and leave the backend out of boot targets so it can stop after the last connection and start again on the next one.
+- When configuring on-demand operation, verify that the first connection starts the service, active work completes, the backend stops when idle, and the next connection starts it again.
+- Keep services running when they need to do background work or maintain connections independently of incoming requests.
