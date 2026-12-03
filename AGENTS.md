@@ -5,3 +5,10 @@
 - For a rarely used stream service with a substantial idle resource footprint and no native socket activation, evaluate `systemd-socket-proxyd`. Start the backend as a dependency of the proxy, configure the proxy with `--exit-idle-time=`, and set `StopWhenUnneeded=true` on the backend. Keep the socket in `sockets.target` and leave the backend out of boot targets so it can stop after the last connection and start again on the next one.
 - When configuring on-demand operation, verify that the first connection starts the service, active work completes, the backend stops when idle, and the next connection starts it again.
 - Keep services running when they need to do background work or maintain connections independently of incoming requests.
+
+# Investigating problems
+
+- Read the official documentation for the installed version first (for example the Hyprland wiki for the version from `hyprctl version`, or the tool's `man` page). Use source code, forums, and issue trackers only for what the documentation does not answer.
+- Do not infer or assume. Verify every claim on the running system (actual state from tools such as `hyprctl`, `drm_info`, or logs) before stating it as fact.
+- If a claim cannot be verified, say so explicitly, label it as unverified, and say what would verify it. Never present a guess as a finding.
+- Fix only the confirmed cause, in the way the user asked. Do not add changes based on your own judgment of the hardware or preferences, and do not hardcode a specific device unless the user asked for it.

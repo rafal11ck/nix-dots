@@ -485,6 +485,13 @@ hl.window_rule({
   float = true,
 })
 
+hl.window_rule({
+  match = {
+    class = "^(com\\.t3tools\\.T3Code)$",
+  },
+  no_auto_hdr = true,
+})
+
 require("appsworkspaces")
 require("dms.colors")
 local monitor = hl.monitor
