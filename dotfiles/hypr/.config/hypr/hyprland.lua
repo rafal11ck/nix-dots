@@ -519,7 +519,7 @@ hl.window_rule({
 hl.window_rule({
   match = {
     class = "^(dev\\.duxlabs\\.calendar)$",
-    title = "^(Calendar)$",
+    title = "^(Calendar — Dux Calendar)$",
   },
   workspace = "special:calendar",
 })
