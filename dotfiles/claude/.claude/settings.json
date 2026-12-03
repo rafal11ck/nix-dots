@@ -28,7 +28,8 @@
     "gitops-skills@fluxcd": true,
     "gopls-lsp@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
-    "diagram-design@diagram-design": true
+    "diagram-design@diagram-design": true,
+    "humanizer@humanizer": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -47,6 +48,12 @@
       "source": {
         "source": "github",
         "repo": "cathrynlavery/diagram-design"
+      }
+    },
+    "humanizer": {
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
       }
     }
   },
