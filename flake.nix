@@ -20,9 +20,9 @@
       url = "github:nixos/nixpkgs/nixos-26.11";
     };
 
-    # TODO: drop once https://github.com/NixOS/nixpkgs/pull/589125 reaches nixos-unstable
+    # Temporary pin for https://github.com/NixOS/nixpkgs/pull/589125.
     nixpkgs-t3code = {
-      url = "github:nixos/nixpkgs?ref=refs/pull/589125/head";
+      url = "github:NixOS/nixpkgs/8850a8003f05dd18789899ebbde24ef614b8c57d";
     };
 
     nix-vscode-extensions = {
