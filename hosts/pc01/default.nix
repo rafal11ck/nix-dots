@@ -10,6 +10,8 @@
     ./comfyui
   ];
 
+  nix.package = pkgs.lixPackageSets.stable.lix;
+
   networking = {
     hostName = "pc01";
     firewall.allowedTCPPorts = [ 5900 ];
