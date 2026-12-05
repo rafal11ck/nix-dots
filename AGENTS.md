@@ -1,3 +1,8 @@
+# NixOS configuration scope
+
+- Apply NixOS configuration changes to all hosts by default. Put common settings in the appropriate module under `modules/shared` unless the user explicitly limits the change to a host.
+- Use host-specific configuration for settings that depend on the host, such as hardware, filesystems, or hostname.
+
 # NixOS services
 
 - When adding or changing a rarely used service, prefer systemd socket activation if the service and its NixOS module support it. Use the module's existing socket configuration when available. Starting the service on the first connection is an acceptable trade-off.
