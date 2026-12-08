@@ -9,6 +9,7 @@
 # Upstream fixes
 
 - Before patching a package locally, check nixpkgs for an open PR that fixes it. If one exists, add a flake input pinned to that PR (`github:nixos/nixpkgs?ref=refs/pull/<number>/head`) and take the package from it through `flakePkgs.<input>`. Do not copy parts of the PR into an overlay. Remove the input once the PR reaches the channel.
+- Look for the newest open PR for the package, not only the first one that fixes the problem. When the version bump and the fix are in different PRs, pin the input to the newest-version PR and apply the fix PR's change as a small overlay on top of it. Mark the input and the overlay each with a TODO linking its PR.
 
 # Investigating problems
 
