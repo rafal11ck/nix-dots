@@ -1,6 +1,7 @@
 {
   lib,
   inputs,
+  flakePkgs,
   ...
 }:
 {
@@ -19,6 +20,19 @@
             patchelf --add-rpath ${lib.getLib super.vapoursynth}/lib $out/bin/mpv
           '';
         });
+
+        # TODO: drop once https://github.com/NixOS/nixpkgs/pull/555921 reaches nixos-unstable
+        t3code =
+          let
+            inherit (flakePkgs.nixpkgs-t3code) t3code;
+          in
+          t3code.override {
+            t3code-unwrapped = t3code.unwrapped.overrideAttrs (old: {
+              postPatch = old.postPatch + ''
+                cp .env.example .env
+              '';
+            });
+          };
 
         nix-output-monitor =
           let
