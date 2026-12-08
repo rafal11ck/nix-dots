@@ -6,6 +6,10 @@
 - When configuring on-demand operation, verify that the first connection starts the service, active work completes, the backend stops when idle, and the next connection starts it again.
 - Keep services running when they need to do background work or maintain connections independently of incoming requests.
 
+# Upstream fixes
+
+- Before patching a package locally, check nixpkgs for an open PR that fixes it. If one exists, add a flake input pinned to that PR (`github:nixos/nixpkgs?ref=refs/pull/<number>/head`) and take the package from it through `flakePkgs.<input>`. Do not copy parts of the PR into an overlay. Remove the input once the PR reaches the channel.
+
 # Investigating problems
 
 - Read the official documentation for the installed version first (for example the Hyprland wiki for the version from `hyprctl version`, or the tool's `man` page). Use source code, forums, and issue trackers only for what the documentation does not answer.
