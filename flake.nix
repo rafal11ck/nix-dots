@@ -20,6 +20,11 @@
       url = "github:nixos/nixpkgs/nixos-26.11";
     };
 
+    # TODO: drop once https://github.com/NixOS/nixpkgs/pull/555921 reaches nixos-unstable
+    nixpkgs-t3code = {
+      url = "github:nixos/nixpkgs?ref=refs/pull/555921/head";
+    };
+
     nix-vscode-extensions = {
       url = "github:nix-community/nix-vscode-extensions";
       inputs.nixpkgs.follows = "nixpkgs";

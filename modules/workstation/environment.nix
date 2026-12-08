@@ -2,6 +2,7 @@
   pkgs,
   config,
   lib,
+  flakePkgs,
   ...
 }:
 {
@@ -120,7 +121,7 @@
     })
     swappy
     syncplay
-    t3code
+    flakePkgs.nixpkgs-t3code.t3code
     talosctl
     termdown
     tesseract
