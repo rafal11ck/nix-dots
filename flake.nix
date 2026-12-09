@@ -22,7 +22,7 @@
 
     # Temporary pin for https://github.com/NixOS/nixpkgs/pull/589125.
     nixpkgs-t3code = {
-      url = "github:NixOS/nixpkgs/8850a8003f05dd18789899ebbde24ef614b8c57d";
+      url = "github:NixOS/nixpkgs/cb0131dc64ec55c8aeb05a85e8d153c1cae41b49";
     };
 
     nix-vscode-extensions = {
