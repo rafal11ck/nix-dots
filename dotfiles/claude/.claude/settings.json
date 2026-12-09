@@ -22,6 +22,8 @@
     ]
   },
   "disableRemoteControl": true,
+  "enableArtifact": false,
+  "disableClaudeAiConnectors": true,
   "enabledPlugins": {
     "caveman@caveman": false,
     "code-simplifier@claude-plugins-official": true,
