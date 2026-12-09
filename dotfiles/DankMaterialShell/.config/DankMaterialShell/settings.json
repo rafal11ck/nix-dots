@@ -162,6 +162,15 @@
       "matchType": "exact",
       "action": "default",
       "urgency": "default"
+    },
+    {
+      "enabled": true,
+      "field": "desktopEntry",
+      "pattern": "org.kde.kdeconnect.daemon",
+      "matchType": "exact",
+      "action": "mute",
+      "urgency": "default",
+      "bypassDnd": false
     }
   ],
   "osdPosition": 4,
