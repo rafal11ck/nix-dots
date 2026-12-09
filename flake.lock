@@ -211,17 +211,17 @@
     },
     "nixpkgs-t3code": {
       "locked": {
-        "lastModified": 1796171825,
-        "narHash": "sha256-rAfvC++bDZHqkBzukGOL5xOWTWHtR3TFkwl3gYpGuwU=",
-        "owner": "NixOS",
+        "lastModified": 1796772779,
+        "narHash": "sha256-SjjiYcTAnF2fMjYTfDaIJm9ro+3/YAFjhFnlHFfv16A=",
+        "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "8850a8003f05dd18789899ebbde24ef614b8c57d",
+        "rev": "d5dbc9d8807103bc1d83c841aeb565c49675d7d6",
         "type": "github"
       },
       "original": {
-        "owner": "NixOS",
+        "owner": "nixos",
+        "ref": "refs/pull/589125/head",
         "repo": "nixpkgs",
-        "rev": "8850a8003f05dd18789899ebbde24ef614b8c57d",
         "type": "github"
       }
     },

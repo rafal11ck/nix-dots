@@ -28,7 +28,7 @@
           in
           t3code.override {
             t3code-unwrapped = t3code.unwrapped.overrideAttrs (old: {
-              postPatch = old.postPatch + ''
+              postPatch = (old.postPatch or "") + ''
                 cp .env.example .env
               '';
             });
