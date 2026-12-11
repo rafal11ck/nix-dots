@@ -43,6 +43,21 @@
     };
   };
 
+  environment.systemPackages = [ pkgs.handy ];
+
+  # System-wide dictation; Hyprland binds call `handy --toggle-transcription` on the running instance.
+  systemd.user.services.handy = {
+    description = "Handy speech-to-text";
+    after = [ "graphical-session.target" ];
+    partOf = [ "graphical-session.target" ];
+    wantedBy = [ "graphical-session.target" ];
+    serviceConfig = {
+      ExecStart = "${pkgs.handy}/bin/handy --start-hidden";
+      Restart = "on-failure";
+      RestartSec = 5;
+    };
+  };
+
   systemd.user.units."app-.scope" = {
     overrideStrategy = "asDropin";
     text = ''

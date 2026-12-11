@@ -210,6 +210,8 @@ hl.bind(mainMod .. " + D",
   hl.dsp.exec_cmd("[workspace unset;float;size 40% 85%;minsize 820, 800;center;pin] " .. cmddictionary),
   { repeating = true })
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(cmdOCR), { repeating = true })
+hl.bind(mainMod .. " + ALT + V", hl.dsp.exec_cmd("handy --toggle-transcription"), { description = "dictation (Handy)" })
+hl.bind(mainMod .. " + ALT + SHIFT + V", hl.dsp.exec_cmd("handy --cancel"), { description = "cancel dictation" })
 
 hl.gesture({
   fingers = 3,
