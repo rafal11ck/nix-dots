@@ -22,7 +22,7 @@
     };
 
     ssh = {
-      startAgent = true;
+      startAgent = !config.services.gnome.gcr-ssh-agent.enable;
     };
 
     nix-ld = {

@@ -7,6 +7,7 @@
   services = {
     blueman.enable = true;
 
+    gnome.gnome-keyring.enable = true;
     gnome.sushi.enable = true;
     tumbler.enable = true;
 
@@ -21,6 +22,12 @@
     };
     displayManager.defaultSession = "hyprland-uwsm";
 
+  };
+
+  security.pam.services.dankshell = {
+    fprintAuth = false;
+    enableGnomeKeyring = true;
+    rules.auth.gnome_keyring.settings.auto_start = true;
   };
 
   systemd.user.services.xdg-desktop-portal-hyprland = {
