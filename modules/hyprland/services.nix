@@ -57,6 +57,11 @@
     description = "Handy speech-to-text";
     after = [ "graphical-session.target" ];
     partOf = [ "graphical-session.target" ];
+    path = [ pkgs.which ];
+    environment = {
+      WEBKIT_SKIA_ENABLE_CPU_RENDERING = "1";
+      LIBGL_ALWAYS_SOFTWARE = "1";
+    };
     serviceConfig = {
       Type = "dbus";
       BusName = "com.pais.handy.SingleInstance";

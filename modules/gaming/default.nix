@@ -21,7 +21,6 @@
     mangohud
     nix-alien
     prismlauncher
-    passt
   ];
 
   # TODO https://github.com/gmodena/nix-flatpak
