@@ -52,13 +52,14 @@
 
   environment.systemPackages = [ pkgs.handy ];
 
-  # System-wide dictation; Hyprland binds call `handy --toggle-transcription` on the running instance.
+  # Started by the dictation shortcut. Type=dbus makes the start wait until Handy is ready.
   systemd.user.services.handy = {
     description = "Handy speech-to-text";
     after = [ "graphical-session.target" ];
     partOf = [ "graphical-session.target" ];
-    wantedBy = [ "graphical-session.target" ];
     serviceConfig = {
+      Type = "dbus";
+      BusName = "com.pais.handy.SingleInstance";
       ExecStart = "${pkgs.handy}/bin/handy --start-hidden";
       Restart = "on-failure";
       RestartSec = 5;
