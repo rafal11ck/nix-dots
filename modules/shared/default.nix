@@ -1,5 +1,7 @@
+{ inputs, ... }:
 {
   imports = [
+    inputs.private.nixosModules.default
     ./boot.nix
     ./nix.nix
     ./environment.nix

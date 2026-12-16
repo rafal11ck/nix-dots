@@ -225,6 +225,26 @@
         "type": "github"
       }
     },
+    "private": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797440135,
+        "narHash": "sha256-HsovwaoN66MyNQv4CGmEdqfaoxGtYshaLESSScSyGmk=",
+        "ref": "refs/heads/main",
+        "rev": "d162afe9449427894e35c54bd084121f8bbd9980",
+        "revCount": 2,
+        "type": "git",
+        "url": "ssh://git@github.com/rafal11ck/nix-private.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/rafal11ck/nix-private.git"
+      }
+    },
     "root": {
       "inputs": {
         "catppuccin": "catppuccin",
@@ -235,7 +255,8 @@
         "nix-vscode-extensions": "nix-vscode-extensions",
         "nixpkgs": "nixpkgs",
         "nixpkgs-stable": "nixpkgs-stable",
-        "nixpkgs-t3code": "nixpkgs-t3code"
+        "nixpkgs-t3code": "nixpkgs-t3code",
+        "private": "private"
       }
     },
     "systems": {

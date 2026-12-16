@@ -2,6 +2,11 @@
   description = "NixOS config flake";
 
   inputs = {
+    private = {
+      url = "git+ssh://git@github.com/rafal11ck/nix-private.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     catppuccin = {
       url = "github:catppuccin/nix";
       inputs.nixpkgs.follows = "nixpkgs";
