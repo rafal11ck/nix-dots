@@ -54,7 +54,6 @@
     hunspellDicts.en_US # English dictionary
     hunspellDicts.pl_PL # Polish dictionary
     inkscape
-    intiface-central
     iosevka
     jaq
     jdk25

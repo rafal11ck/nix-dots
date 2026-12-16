@@ -232,11 +232,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797440135,
-        "narHash": "sha256-HsovwaoN66MyNQv4CGmEdqfaoxGtYshaLESSScSyGmk=",
+        "lastModified": 1797442291,
+        "narHash": "sha256-DZcDcHkfXNzPbzl1cbO8ur2T9RYVN+aoU6BPLQqowb4=",
         "ref": "refs/heads/main",
-        "rev": "d162afe9449427894e35c54bd084121f8bbd9980",
-        "revCount": 2,
+        "rev": "1c47912925e9ea9079e0994eff2ac0e43d4b2bb6",
+        "revCount": 3,
         "type": "git",
         "url": "ssh://git@github.com/rafal11ck/nix-private.git"
       },
