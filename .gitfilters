@@ -7,3 +7,6 @@
 [filter "mpv-shim-conf"]
 	clean = jq -j --indent 4 'del(.fullscreen)'
 	smudge = cat
+[filter "handy-settings"]
+	clean = jq -j '.settings.post_process_api_keys |= map_values(\"\")'
+	smudge = cat
