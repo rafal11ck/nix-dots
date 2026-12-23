@@ -16,6 +16,7 @@ local cmdmainterminal = "foot -e zellij -l welcome"
 
 local applauncher = "tofi-drun --drun-launch=true"
 local cmdOCR = scriptsDir .. "/ocr.sh"
+local cmdReadAloud = [[pgrep -x pw-play && spd-say -C || spd-say -- "$(wl-paste -p)"]]
 
 local fontsize = 10
 local rounding = 15
@@ -214,6 +215,7 @@ hl.bind("CTRL + ALT + space",hl.dsp.exec_cmd("systemctl --user start handy && ha
   { description = "dictation (Handy)" })
 hl.bind("Escape", hl.dsp.exec_cmd("systemctl --user is-active --quiet handy && handy --cancel"),
   { non_consuming = true, description = "cancel dictation" })
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd(cmdReadAloud), { description = "read selection aloud" })
 
 hl.gesture({
   fingers = 3,
