@@ -4,11 +4,11 @@ dotfiles/jellyfin-mpv-shim/.config/jellyfin-mpv-shim/mpv.conf
 dotfiles/hypr/.config/hypr/scheme/current.conf
 dotfiles/hypr/.config/hypr/monitors.conf
 dotfiles/nvim/.config/nvim/lua/plugins/dankcolors.lua
-dotfiles/DankMaterialShell/.config/DankMaterialShell/.changelog-*
-dotfiles/DankMaterialShell/.config/DankMaterialShell/.firstlaunch
+dotfiles/DankMaterialShell/.config/dms/.changelog-*
+dotfiles/DankMaterialShell/.config/dms/.firstlaunch
 dotfiles/hypr/.config/hypr/.luarc.json
 dotfiles/hypr/.config/hypr/dms/outputs.lua
-dotfiles/DankMaterialShell/.config/DankMaterialShell/monitors.json
+dotfiles/DankMaterialShell/.config/dms/monitors.json
 dotfiles/jellyfin-mpv-shim/.config/jellyfin-mpv-shim/instance.lock.guard
 dotfiles/jellyfin-mpv-shim/.config/jellyfin-mpv-shim/offline
 dotfiles/jellyfin-mpv-shim/.config/jellyfin-mpv-shim/users.json
@@ -18,4 +18,4 @@ result
 result-*
 *.db
 .direnv/
-dotfiles/DankMaterialShell/.config/DankMaterialShell/config.d/50-local.json
+dotfiles/DankMaterialShell/.config/dms/config.d/50-local.json

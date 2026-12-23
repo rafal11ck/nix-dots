@@ -1,4 +1,4 @@
-dotfiles/DankMaterialShell/.config/DankMaterialShell/settings.json filter=dms-settings
+dotfiles/DankMaterialShell/.config/dms/settings.json filter=dms-settings
 dotfiles/jellyfin-mpv-shim/.config/jellyfin-mpv-shim/conf.json filter=mpv-shim-conf
-dotfiles/DankMaterialShell/.config/DankMaterialShell/plugin_settings.json filter=dms-plugin-settings
+dotfiles/DankMaterialShell/.config/dms/plugin_settings.json filter=dms-plugin-settings
 dotfiles/handy/.local/share/com.pais.handy/settings_store.json filter=handy-settings
