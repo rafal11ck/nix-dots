@@ -52,6 +52,7 @@
   };
 
   imports = [
+    ./audiocpp.nix
     ./libvirtd.nix
     ./networking.nix
     ./pipewire.nix

@@ -2,10 +2,12 @@
   pkgs,
   config,
   lib,
+  flakePkgs,
   ...
 }:
 {
   environment.systemPackages = with pkgs; [
+    flakePkgs.audiocpp.vulkan
 
     iperf
     nautilus
