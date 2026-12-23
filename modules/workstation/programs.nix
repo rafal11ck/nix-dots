@@ -8,8 +8,13 @@
 {
   imports = [ inputs.kokoro-tts.nixosModules.default ];
 
+  environment.sessionVariables.RENPY_TTS_COMMAND = "spd-say";
+
   programs = {
-    kokoro-tts.enable = true;
+    kokoro-tts = {
+      enable = true;
+      renpyTts = false;
+    };
 
     obs-studio = {
       enable = true;
