@@ -16,7 +16,7 @@ local cmdmainterminal = "foot -e zellij -l welcome"
 
 local applauncher = "tofi-drun --drun-launch=true"
 local cmdOCR = scriptsDir .. "/ocr.sh"
-local cmdReadAloud = [[pgrep -x pw-play && spd-say -C || spd-say -- "$(wl-paste -p)"]]
+local cmdReadAloud = [[pgrep -f '^spd-say --wait' > /dev/null && spd-say --cancel || spd-say --wait -- "$(wl-paste -p)"]]
 
 local fontsize = 10
 local rounding = 15
