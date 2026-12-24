@@ -277,7 +277,28 @@
         "nixpkgs": "nixpkgs",
         "nixpkgs-stable": "nixpkgs-stable",
         "nixpkgs-t3code": "nixpkgs-t3code",
-        "private": "private"
+        "private": "private",
+        "sd-audiocpp": "sd-audiocpp"
+      }
+    },
+    "sd-audiocpp": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798036660,
+        "narHash": "sha256-7AXhuCU+TPjfZW92BwWLxlHyEVF2kJFjWEWkqjLVapo=",
+        "owner": "rafal11ck",
+        "repo": "sd-audiocpp",
+        "rev": "13b51569697790740278aff0f1d90fa53ac53476",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rafal11ck",
+        "repo": "sd-audiocpp",
+        "type": "github"
       }
     },
     "systems": {
