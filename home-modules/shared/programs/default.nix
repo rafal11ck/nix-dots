@@ -56,6 +56,8 @@ in
     git = {
       enable = true;
 
+      lfs.enable = true;
+
       includes = [
         {
           condition = "gitdir:~/nix-dots/";
