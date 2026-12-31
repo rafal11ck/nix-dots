@@ -1,5 +1,6 @@
 {
   config,
+  pkgs,
   ...
 }:
 let
@@ -55,6 +56,7 @@ in
     };
     git = {
       enable = true;
+      package = pkgs.gitFull;
 
       lfs.enable = true;
 
@@ -87,6 +89,7 @@ in
         fetch = {
           prune = true;
         };
+        credential.helper = "libsecret";
       };
     };
     starship = {
